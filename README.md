@@ -14,7 +14,7 @@ AI-assisted planner for workouts and fitness routines.
 
 Fitness AI Planner is a fitness planning project in the TheAdhithyanKR/fitness-ai-planner repository. AI fitness and nutrition planner built with Next.js, TypeScript, and Tailwind CSS.
 
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The primary manifest is $(@{Path=package.json; Json=}.Path), and the commands below are taken from its scripts.
+The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The primary manifest is `package.json`, and the commands below are taken from its scripts.
 
 ## Key Features
 
