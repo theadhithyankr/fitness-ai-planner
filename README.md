@@ -1,39 +1,66 @@
+<div align="center">
+
 # Fitness AI Planner
 
-AI fitness and nutrition planner built with Next.js, TypeScript, and Tailwind CSS.
+AI-assisted planner for workouts and fitness routines.
+
+![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs) ![React](https://img.shields.io/badge/React-20232A?logo=react) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+
+[Repository](https://github.com/theadhithyankr/fitness-ai-planner)
+
+</div>
+
+## Overview
+
+Fitness AI Planner is a fitness planning project in the TheAdhithyanKR/fitness-ai-planner repository. AI fitness and nutrition planner built with Next.js, TypeScript, and Tailwind CSS.
+
+The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The primary manifest is $(System.Collections.Hashtable.Path), and the commands below are taken from its scripts.
 
 ## Key Features
-- AI fitness and nutrition planner built with Next.js, TypeScript, and Tailwind CSS
-- AI/service layer is separated into dedicated source files so prompts, model calls, and UI actions are easier to inspect.
-- Firebase or Genkit files are documented where the repository uses them for app services or AI workflows.
-- Organized UI components and screens make the main user flows visible from the project structure.
-- Package scripts provide reproducible development, build, and preview commands.
+
+- Goal-oriented workout planning experience
+- AI-assisted routine generation flow
+- Inputs structured around user fitness context
+- Portfolio example of a practical health and planning assistant
 
 ## Tech Stack
-- JavaScript/TypeScript
+
 - Next.js
 - React
 - Tailwind CSS
 - Firebase
 
 ## Project Structure
-- src/app or app - application routes, screens, and layout files.
-- components - reusable UI and workflow components.
-- src/ai - AI flows, model setup, or prompt orchestration.
 
-## Setup and Run
-```bash
-git clone https://github.com/theadhithyankr/fitness-ai-planner.git
-cd fitness-ai-planner
+`	ext
+.
+|-- .idx/dev.nix
+|-- .modified
+|-- components.json
+|-- next.config.ts
+|-- package.json
+|-- package-lock.json
+|-- postcss.config.mjs
+|-- README.md
+|-- tailwind.config.ts
+|-- tsconfig.json
+`
+
+## Setup
+
+`ash
 npm install
 npm run dev
-npm run build
-```
+`
 
 ## What This Project Demonstrates
-- Building user-facing web applications with component-based UI and modern frontend tooling.
-- Integrating managed backend services for auth, persistence, realtime data, or app infrastructure.
-- Presenting project scope, setup, and technical choices clearly for reviewers and recruiters.
 
-## Repository
-- GitHub: https://github.com/theadhithyankr/fitness-ai-planner
+- Ability to turn a focused product idea into a working codebase
+- Practical use of the repository's chosen framework and tooling
+- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
+- Project-specific implementation around fitness planning
+
+## Links
+
+- Repository: [https://github.com/theadhithyankr/fitness-ai-planner](https://github.com/theadhithyankr/fitness-ai-planner)
+- Live demo: [https://fitness-ai-murex.vercel.app](https://fitness-ai-murex.vercel.app)
